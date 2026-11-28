@@ -3,12 +3,15 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: 晓璇&三土
+title: 大土和小葵
 subtitle: 和亲爱的在一起
 description: '这是我们相亲相爱的小窝'
 keywords: 日本,程序员，エンジニア，爬山，旅游，美食
-author: 三土
-language: en
+author: 大土
+language:
+  - zh-CN
+  - ja
+  - en
 timezone: Japan
 email: coderyao1993@yahoo.co.jp
 
@@ -158,8 +161,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-##theme: landscape
-theme: Wikitten
+theme: landscape
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
